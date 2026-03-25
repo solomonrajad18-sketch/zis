@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engage Zion | Premium Statutory Advisory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+        
+        body { 
+            font-family: 'Plus+Jakarta Sans', sans-serif; 
+            background: #f8fafc; 
+            font-size: 1.125rem; 
+            color: #0f172a;
+        }
+
+        /* High-Visibility Pricing Cards */
+        .pricing-card { 
+            background: white; 
+            border: 2px solid #f1f5f9; 
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .pricing-card:hover { 
+            transform: scale(1.05);
+            border-color: #2563eb;
+            box-shadow: 0 40px 100px rgba(37, 99, 235, 0.1);
+        }
+
+        /* Form Visibility */
+        .form-input { 
+            background: #ffffff; 
+            border: 2px solid #e2e8f0; 
+            transition: all 0.3s ease;
+        }
+        .form-input:focus { 
+            border-color: #2563eb; 
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+            outline: none;
+        }
+
+        /* Thank You Overlay */
+        #thankYouPage {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            background: #ffffff;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        #thankYouPage.active { display: flex; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b-2 border-gray-100 px-8 py-6 flex justify-between items-center">
+        <a href="index.html" class="text-xs font-black uppercase tracking-[0.4em] text-blue-600 hover:text-black transition">&larr; Corporate Hub</a>
+        <span class="text-[10px] font-black uppercase tracking-widest text-gray-400">Secure Engagement Portal</span>
+    </nav>
+
+    <section class="pt-48 pb-20 px-8">
+        <div class="max-w-7xl mx-auto text-center mb-20" data-aos="fade-down">
+            <h1 class="text-6xl lg:text-8xl font-black tracking-tighter mb-6 italic text-slate-900">Flexible <span class="text-blue-600 underline decoration-8 decoration-blue-100 underline-offset-8">Advisory.</span></h1>
+            <p class="text-xl text-gray-500 font-medium">Professional statutory support tailored to your establishment's scale.</p>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-8">
+            <div class="pricing-card p-12 rounded-[3.5rem] flex flex-col h-full" data-aos="fade-up">
+                <span class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-4">Foundation</span>
+                <h3 class="text-3xl font-black mb-8 italic text-slate-900 leading-tight">Startup <br>Compliance</h3>
+                <p class="text-4xl font-black text-blue-600 mb-10 tracking-tighter italic font-light uppercase">Custom Quote</p>
+                <ul class="space-y-5 text-sm font-bold text-gray-500 mb-12 flex-1">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Monthly PF/ESI Filings</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Up to 50 Employees</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Monthly ECR Reports</li>
+                </ul>
+                <a href="#form-section" class="w-full py-5 border-4 border-slate-900 text-slate-900 rounded-2xl text-center font-black uppercase text-[10px] tracking-widest hover:bg-slate-900 hover:text-white transition">Select Plan</a>
+            </div>
+
+            <div class="pricing-card p-12 rounded-[3.5rem] bg-blue-600 text-white shadow-2xl scale-105 border-none flex flex-col h-full relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <div class="absolute top-8 right-8 bg-white text-blue-600 px-4 py-1 rounded-full text-[9px] font-black tracking-widest">MOST POPULAR</div>
+                <span class="text-[10px] font-black uppercase tracking-widest text-blue-200 mb-4">Pan-India</span>
+                <h3 class="text-3xl font-black mb-8 italic leading-tight">Enterprise <br>Directives</h3>
+                <p class="text-4xl font-black text-white mb-10 tracking-tighter italic font-light uppercase">Contact Us</p>
+                <ul class="space-y-5 text-sm font-bold text-blue-100 mb-12 flex-1">
+                    <li><i class="fas fa-check text-white mr-2"></i> Full Statutory Audits</li>
+                    <li><i class="fas fa-check text-white mr-2"></i> Multi-State PT/LWF</li>
+                    <li><i class="fas fa-check text-white mr-2"></i> Labor Office Liaison</li>
+                    <li><i class="fas fa-check text-white mr-2"></i> Priority Phone Support</li>
+                </ul>
+                <a href="#form-section" class="w-full py-5 bg-white text-blue-600 rounded-2xl text-center font-black uppercase text-[10px] tracking-widest hover:bg-slate-900 hover:text-white transition">Inquire Now</a>
+            </div>
+
+            <div class="pricing-card p-12 rounded-[3.5rem] flex flex-col h-full" data-aos="fade-up" data-aos-delay="200">
+                <span class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-4">Ad-Hoc</span>
+                <h3 class="text-3xl font-black mb-8 italic text-slate-900 leading-tight">Specialized <br>Claims</h3>
+                <p class="text-4xl font-black text-blue-600 mb-10 tracking-tighter italic font-light uppercase">One-Time</p>
+                <ul class="space-y-5 text-sm font-bold text-gray-500 mb-12 flex-1">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Complex PF Withdrawals</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Rejected Claim Appeals</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Death Benefit Processing</li>
+                </ul>
+                <a href="#form-section" class="w-full py-5 border-4 border-slate-900 text-slate-900 rounded-2xl text-center font-black uppercase text-[10px] tracking-widest hover:bg-slate-900 hover:text-white transition">Start Case</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="form-section" class="py-32 bg-slate-900 text-white px-8 border-y-8 border-blue-600">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-blue-500 font-black uppercase tracking-[0.5em] text-xs mb-6 block underline decoration-4 underline-offset-8">Engagement Form</span>
+                <h2 class="text-6xl font-black tracking-tighter italic">Initiate <br>The Directive.</h2>
+            </div>
+
+            <form id="zionFinalForm" class="space-y-8" data-aos="zoom-in">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <label class="text-[10px] font-black uppercase tracking-widest text-slate-500 px-2">Principal Contact Name</label>
+                        <input type="text" placeholder="Full Name" required class="w-full py-5 px-8 bg-slate-800 rounded-2xl border-2 border-slate-700 focus:border-blue-500 outline-none font-bold text-lg transition-all">
+                    </div>
+                    <div class="space-y-4">
+                        <label class="text-[10px] font-black uppercase tracking-widest text-slate-500 px-2">Corporate Entity Name</label>
+                        <input type="text" placeholder="Company Name" required class="w-full py-5 px-8 bg-slate-800 rounded-2xl border-2 border-slate-700 focus:border-blue-500 outline-none font-bold text-lg transition-all">
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <label class="text-[10px] font-black uppercase tracking-widest text-slate-500 px-2">Work Email Address</label>
+                        <input type="email" placeholder="consult@company.com" required class="w-full py-5 px-8 bg-slate-800 rounded-2xl border-2 border-slate-700 focus:border-blue-500 outline-none font-bold text-lg transition-all">
+                    </div>
+                    <div class="space-y-4">
+                        <label class="text-[10px] font-black uppercase tracking-widest text-slate-500 px-2">Direct Mobile Number</label>
+                        <input type="tel" placeholder="+91 XXXX XXX XXX" required class="w-full py-5 px-8 bg-slate-800 rounded-2xl border-2 border-slate-700 focus:border-blue-500 outline-none font-bold text-lg transition-all">
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <label class="text-[10px] font-black uppercase tracking-widest text-slate-500 px-2">Primary Statutory Requirement</label>
+                    <select required class="w-full py-5 px-8 bg-slate-800 rounded-2xl border-2 border-slate-700 focus:border-blue-500 outline-none font-bold text-lg cursor-pointer text-slate-400">
+                        <option value="">Select Category</option>
+                        <option>PF Mastery & Withdrawal</option>
+                        <option>Health (ESI) Management</option>
+                        <option>Audit Defense & Liaison</option>
+                        <option>Professional Tax (State License)</option>
+                        <option>Payroll Advisory</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full py-6 bg-blue-600 text-white rounded-3xl font-black text-xs uppercase tracking-[0.4em] hover:bg-white hover:text-blue-600 transition-all shadow-2xl shadow-blue-500/20">Submit Engagement Request</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="thankYouPage">
+        <div class="p-8" data-aos="zoom-in">
+            <div class="w-32 h-32 bg-blue-600 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-12 shadow-2xl shadow-blue-200 animate-bounce">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2 class="text-7xl font-black tracking-tighter italic mb-4">Request <span class="text-blue-600 underline">Received.</span></h2>
+            <p class="text-xl text-gray-500 font-bold uppercase tracking-widest mb-12">Expert Analysis Initiated</p>
+            <div class="text-xs font-black text-gray-400 uppercase tracking-[0.4em]">
+                Returning to Corporate Hub in <span id="timer" class="text-blue-600 text-lg">5</span> seconds...
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        const form = document.getElementById('zionFinalForm');
+        form.onsubmit = (e) => {
+            e.preventDefault();
+            const thankYou = document.getElementById('thankYouPage');
+            thankYou.classList.add('active');
+            
+            let count = 5;
+            const timer = document.getElementById('timer');
+            const countdown = setInterval(() => {
+                count--;
+                timer.innerText = count;
+                if(count === 0) {
+                    clearInterval(countdown);
+                    window.location.href = 'index.html'; 
+                }
+            }, 1000);
+        };
+    </script>
+</body>
+</html>

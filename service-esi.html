@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESIC Health & Security | Zion Integrated</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+        
+        body { 
+            font-family: 'Plus+Jakarta Sans', sans-serif; 
+            background: #ffffff; 
+            font-size: 1.125rem; 
+            color: #0f172a;
+        }
+
+        .esi-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+
+        /* High Visibility Benefit Cards */
+        .benefit-tile { 
+            background: white; 
+            border: 2px solid #f1f5f9; 
+            transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        .benefit-tile:hover { 
+            border-color: #3b82f6; 
+            transform: scale(1.03);
+            box-shadow: 0 30px 60px rgba(59, 130, 246, 0.1);
+        }
+
+        /* Pulse for Live Status */
+        .status-ping { animation: ping-blue 2s infinite; }
+        @keyframes ping-blue { 0% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(59, 130, 246, 0); } 100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); } }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b-2 border-gray-100 px-8 py-6 flex justify-between items-center">
+        <a href="index.html" class="text-xs font-black uppercase tracking-[0.4em] text-blue-600 hover:text-black transition">&larr; Corporate Hub</a>
+        <div class="flex items-center gap-4">
+            <div class="w-3 h-3 bg-blue-500 rounded-full status-ping"></div>
+            <span class="text-[10px] font-black uppercase tracking-widest text-gray-400">ESI Liaison Active</span>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-24 px-8 esi-gradient text-white relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div data-aos="fade-right">
+                <span class="text-blue-400 font-bold uppercase tracking-[0.3em] text-xs mb-6 block">Directive 02</span>
+                <h1 class="text-7xl lg:text-9xl font-black tracking-tighter leading-[0.85] mb-10 text-white">Health <br><span class="text-blue-400 italic">Security.</span></h1>
+                <p class="text-xl text-slate-400 font-medium leading-relaxed mb-12">
+                    Ensuring your workforce is protected under the ESIC Act. From instant Pehchan cards to complex accident reports, we manage the safety of your establishment.
+                </p>
+                <div class="flex flex-wrap gap-8">
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-id-card text-4xl text-blue-500"></i>
+                        <span class="text-xs font-black uppercase tracking-widest text-slate-300">Instant TIC <br>Generation</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-ambulance text-4xl text-red-500"></i>
+                        <span class="text-xs font-black uppercase tracking-widest text-slate-300">Form 12 <br>Emergency Desk</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative hidden lg:flex justify-center" data-aos="zoom-in">
+                <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-20 rounded-[4rem] shadow-2xl">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/Employee%27s_State_Insurance_Corporation_logo.svg/1200px-Employee%27s_State_Insurance_Corporation_logo.svg.png" class="w-56 mx-auto brightness-0 invert opacity-70" alt="ESIC">
+                    <p class="text-center mt-12 text-[10px] font-black text-slate-500 tracking-[0.5em] uppercase italic">Authorized Liaison Partner</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-32 px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <div class="benefit-tile p-12 rounded-[3rem]" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-10"><i class="fas fa-hospital"></i></div>
+                    <h4 class="text-3xl font-black tracking-tighter mb-4 uppercase">Code Registration</h4>
+                    <p class="text-gray-500 text-sm font-bold leading-relaxed italic">New ESIC code procurement and initial entity setup.</p>
+                </div>
+
+                <div class="benefit-tile p-12 rounded-[3rem]" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-green-50 text-green-600 rounded-2xl flex items-center justify-center text-3xl mb-10"><i class="fas fa-user-plus"></i></div>
+                    <h4 class="text-3xl font-black tracking-tighter mb-4 uppercase">Enrollment Hub</h4>
+                    <p class="text-gray-500 text-sm font-bold leading-relaxed italic">Batch online registration of employees and their dependents.</p>
+                </div>
+
+                <div class="benefit-tile p-12 rounded-[3rem]" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center text-3xl mb-10"><i class="fas fa-id-card-clip"></i></div>
+                    <h4 class="text-3xl font-black tracking-tighter mb-4 uppercase">Pehchan Cards</h4>
+                    <p class="text-gray-500 text-sm font-bold leading-relaxed italic">Generation of TIC and Permanent Medical ID cards.</p>
+                </div>
+
+                <div class="lg:col-span-2 bg-red-600 text-white p-16 rounded-[4rem] shadow-2xl flex flex-col md:flex-row justify-between items-center gap-10" data-aos="zoom-in">
+                    <div class="max-w-md">
+                        <div class="flex items-center gap-6 mb-6">
+                            <i class="fas fa-exclamation-triangle text-5xl"></i>
+                            <h4 class="text-4xl font-black tracking-tighter uppercase leading-none">Form 12 <br>Emergency</h4>
+                        </div>
+                        <p class="text-red-100 text-sm font-bold leading-relaxed italic">Accident Report handling for on-duty injuries. We provide immediate documentation to protect the employer and ensure worker care.</p>
+                    </div>
+                    <button class="bg-white text-red-600 px-12 py-5 rounded-full font-black text-xs tracking-widest uppercase hover:bg-black hover:text-white transition-all shadow-xl">Contact Liaison</button>
+                </div>
+
+                <div class="benefit-tile p-12 rounded-[3rem]" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-yellow-50 text-yellow-600 rounded-2xl flex items-center justify-center text-3xl mb-10"><i class="fas fa-hand-holding-medical"></i></div>
+                    <h4 class="text-3xl font-black tracking-tighter mb-4 uppercase">Benefit Liaison</h4>
+                    <p class="text-gray-500 text-sm font-bold leading-relaxed italic">Facilitating Maternity, Sickness, and Disablement claims.</p>
+                </div>
+
+                <div class="bg-slate-900 text-white p-12 rounded-[3rem] shadow-2xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-10"><i class="fas fa-file-contract"></i></div>
+                    <h4 class="text-3xl font-black tracking-tighter mb-4 uppercase italic text-blue-400">Form 6 Returns</h4>
+                    <p class="text-slate-400 text-sm font-bold leading-relaxed">Meticulous preparation and online filing of half-yearly statutory returns.</p>
+                </div>
+
+                <div class="lg:col-span-2 bg-white p-16 rounded-[4rem] border-4 border-blue-50 flex justify-between items-center" data-aos="fade-up">
+                    <div>
+                        <h4 class="text-4xl font-black tracking-tighter mb-4">Challan Accuracy Index</h4>
+                        <p class="text-gray-400 text-sm font-black uppercase tracking-[0.2em]">Zero Error Threshold Guaranteed</p>
+                    </div>
+                    <div class="text-7xl font-black text-blue-600 opacity-20">100%</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-24 bg-white border-t-4 border-gray-100 text-center">
+        <p class="text-xs font-black uppercase tracking-[0.5em] text-gray-300 mb-12">Statutory Transition</p>
+        <a href="service-audit.html" class="text-4xl font-black tracking-tighter text-blue-600 hover:text-black transition">
+            Next: Audit Readiness & Payroll &rarr;
+        </a>
+    </footer>
+
+    <div class="fixed bottom-12 right-12 z-[200]">
+        <button onclick="toggleBot()" class="w-22 h-22 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center text-4xl hover:scale-110 transition-transform">
+            <i class="fas fa-shield-heart"></i>
+        </button>
+        <div id="botBox" class="hidden absolute bottom-28 right-0 w-[420px] bg-white border-2 border-gray-100 shadow-[0_50px_100px_rgba(0,0,0,0.25)] flex flex-col rounded-[3rem] overflow-hidden animate-in fade-in slide-in-from-bottom-5">
+            <div class="p-10 bg-slate-950 text-white flex justify-between items-center">
+                <div>
+                    <p class="text-xs font-black uppercase tracking-widest text-blue-500 mb-1">Health Specialist</p>
+                    <p class="text-2xl font-black tracking-tighter uppercase">ESI Advisory</p>
+                </div>
+                <button onclick="toggleBot()"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="botBody" class="h-96 p-10 overflow-y-auto bg-slate-50 space-y-6 text-sm font-bold leading-relaxed">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 italic">"Zion Integrated: We prioritize your establishment's health. Ask about medical card generation or accident report filing."</div>
+            </div>
+            <div class="p-6 bg-white border-t flex gap-3">
+                <input id="botInput" type="text" placeholder="Type query..." class="flex-1 px-6 py-5 bg-slate-100 rounded-2xl outline-none font-bold text-lg">
+                <button onclick="handleBot()" class="bg-blue-600 text-white px-8 rounded-2xl transition hover:bg-black"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        function toggleBot() { document.getElementById('botBox').classList.toggle('hidden'); }
+        function handleBot() {
+            const i = document.getElementById('botInput');
+            const b = document.getElementById('botBody');
+            if(!i.value) return;
+            b.innerHTML += `<div class="bg-blue-600 text-white p-5 rounded-2xl self-end ml-16 shadow-md">"${i.value}"</div>`;
+            setTimeout(() => {
+                b.innerHTML += `<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-gray-700">Understood. For ESIC related pricing or establishment audits, our expert desk will contact you shortly after you submit the contact form.</div>`;
+                b.scrollTop = b.scrollHeight;
+            }, 600);
+            i.value = '';
+        }
+    </script>
+</body>
+</html>

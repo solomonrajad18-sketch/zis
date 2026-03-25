@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PF Mastery | Zion Integrated Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+        
+        body { 
+            font-family: 'Plus+Jakarta Sans', sans-serif; 
+            background: #fafbff; 
+            font-size: 1.125rem; 
+            color: #1a1a1a;
+        }
+
+        /* High Visibility Cards */
+        .mastery-tile { 
+            background: white; 
+            border: 2px solid #f1f5f9; 
+            transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        .mastery-tile:hover { 
+            border-color: #2563eb; 
+            transform: translateY(-10px) scale(1.01);
+            box-shadow: 0 30px 60px rgba(37, 99, 235, 0.08);
+        }
+
+        /* Animated Progress for Accuracy */
+        .bar-grow { width: 0%; transition: width 2s ease-out; }
+        .aos-animate .bar-grow { width: 100%; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b-2 border-gray-100 px-8 py-6 flex justify-between items-center">
+        <a href="index.html" class="text-xs font-black uppercase tracking-[0.4em] text-blue-600 hover:text-black transition">&larr; Corporate Hub</a>
+        <div class="flex gap-4">
+            <span class="px-4 py-2 bg-blue-50 text-blue-700 text-[10px] font-bold rounded-full">PF DIRECTIVE ACTIVE</span>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-24 px-8 bg-white">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div data-aos="fade-right">
+                <span class="text-blue-600 font-bold uppercase tracking-[0.3em] text-xs mb-6 block">Directive 01</span>
+                <h1 class="text-7xl lg:text-9xl font-black tracking-tighter leading-[0.85] mb-10">PF <br><span class="text-blue-600 italic">Mastery.</span></h1>
+                <p class="text-xl text-gray-500 font-medium leading-relaxed mb-12">
+                    Two decades of surgical precision in EPF management. We mitigate risk, expedite claims, and ensure 100% statutory adherence for your establishment.
+                </p>
+                <div class="p-8 bg-slate-50 rounded-[2.5rem] border-2 border-slate-100" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="flex justify-between items-center mb-6 font-black text-xs uppercase tracking-widest text-gray-400">
+                        <span>Settlement Accuracy Index</span>
+                        <span class="text-blue-600">100% Verified</span>
+                    </div>
+                    <div class="h-3 w-full bg-gray-200 rounded-full overflow-hidden">
+                        <div class="h-full bg-blue-600 bar-grow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <div class="bg-blue-600 p-16 rounded-[4rem] shadow-2xl relative overflow-hidden">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-blue-400 rounded-full blur-3xl opacity-50"></div>
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/EPFO_Logo.svg/1200px-EPFO_Logo.svg.png" class="w-48 mx-auto drop-shadow-2xl brightness-0 invert" alt="EPFO">
+                    <p class="text-center mt-10 text-xs font-black text-blue-200 tracking-[0.4em] uppercase">Authorized Consultant Portal</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-32 px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="mastery-tile p-10 rounded-[3rem]" data-aos="fade-up">
+                    <i class="fas fa-building-circle-check text-4xl text-blue-600 mb-8"></i>
+                    <h4 class="text-2xl font-black tracking-tighter mb-4">Code Registration</h4>
+                    <p class="text-gray-400 text-sm font-medium leading-relaxed">Securing new PF establishment codes for corporate entities and startups.</p>
+                </div>
+
+                <div class="mastery-tile p-10 rounded-[3rem]" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-file-invoice text-4xl text-purple-600 mb-8"></i>
+                    <h4 class="text-2xl font-black tracking-tighter mb-4">Monthly ECR</h4>
+                    <p class="text-gray-400 text-sm font-medium leading-relaxed">Preparation and flawless filing of Electronic Challan-cum-Returns.</p>
+                </div>
+
+                <div class="mastery-tile p-10 rounded-[3rem]" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-address-book text-4xl text-green-600 mb-8"></i>
+                    <h4 class="text-2xl font-black tracking-tighter mb-4">UAN & KYC</h4>
+                    <p class="text-gray-400 text-sm font-medium leading-relaxed">Generation and mass seeding of Aadhaar, Bank, and PAN details.</p>
+                </div>
+
+                <div class="bg-gray-950 p-10 rounded-[3rem] text-white shadow-2xl" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-hand-holding-dollar text-4xl text-blue-500 mb-8"></i>
+                    <h4 class="text-2xl font-black tracking-tighter mb-4 uppercase">Withdrawal Desk</h4>
+                    <p class="text-gray-500 text-sm font-medium leading-relaxed italic">Expert handling of Form 19, 10C, and Form 31 Advances.</p>
+                </div>
+
+                <div class="mastery-tile p-10 rounded-[3rem]" data-aos="fade-up">
+                    <i class="fas fa-arrows-spin text-4xl text-yellow-500 mb-8"></i>
+                    <h4 class="text-2xl font-black tracking-tighter mb-4">Account Transfer</h4>
+                    <p class="text-gray-400 text-sm font-medium leading-relaxed">Consolidating fragmented Member IDs into a unified UAN profile.</p>
+                </div>
+
+                <div class="mastery-tile p-10 rounded-[3rem] lg:col-span-2 border-red-100 bg-red-50/30" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center gap-8 h-full">
+                        <div class="w-20 h-20 bg-red-600 text-white rounded-3xl flex items-center justify-center text-3xl shadow-xl shadow-red-200">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-3xl font-black tracking-tighter mb-2">Priority Death Claims</h4>
+                            <p class="text-gray-500 text-sm font-bold uppercase tracking-widest">EDLI & Pension Settlements</p>
+                            <p class="text-gray-400 text-xs mt-2 font-medium">Compassionate and expedited nominee benefit processing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mastery-tile p-10 rounded-[3rem]" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-globe text-4xl text-blue-400 mb-8"></i>
+                    <h4 class="text-2xl font-black tracking-tighter mb-4">Global Expat</h4>
+                    <p class="text-gray-400 text-sm font-medium leading-relaxed">International Worker compliance and Certificate of Coverage (CoC).</p>
+                </div>
+
+                <div class="lg:col-span-4 bg-slate-900 p-14 rounded-[4rem] text-white flex flex-col md:flex-row justify-between items-center border-b-8 border-blue-600 shadow-2xl" data-aos="zoom-in">
+                    <div class="max-w-xl">
+                        <span class="text-blue-500 font-black text-xs uppercase tracking-widest mb-4 block">Risk Mitigation</span>
+                        <h4 class="text-4xl font-black tracking-tighter mb-4">Interest & Penalty Defense</h4>
+                        <p class="text-gray-400 text-sm font-medium leading-relaxed">Legal representation for Section 7A, 7B, 7Q, and 14B proceedings. We safeguard your capital from statutory damages.</p>
+                    </div>
+                    <a href="contact.html" class="mt-8 md:mt-0 px-12 py-5 bg-blue-600 text-white rounded-full font-black text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-blue-600 transition-all">Secure Representation</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-24 bg-white border-t-2 border-gray-100 text-center">
+        <p class="text-xs font-black uppercase tracking-[0.5em] text-gray-300 mb-10 italic">Statutory Transition</p>
+        <a href="service-esi.html" class="text-3xl font-black tracking-tighter text-blue-600 hover:text-black transition">
+            Next: Health & Social Security (ESI) &rarr;
+        </a>
+    </footer>
+
+    <div class="fixed bottom-12 right-12 z-[200]">
+        <button onclick="toggleBot()" class="w-20 h-20 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center text-3xl hover:scale-110 transition-transform">
+            <i class="fas fa-shield-alt"></i>
+        </button>
+        <div id="botBox" class="hidden absolute bottom-24 right-0 w-96 bg-white border-2 border-gray-100 shadow-2xl flex flex-col rounded-[2rem] overflow-hidden">
+            <div class="p-8 bg-slate-900 text-white flex justify-between">
+                <div><p class="text-xs font-black uppercase tracking-widest text-blue-400 mb-1">PF Specialist</p><p class="text-xl font-extrabold tracking-tighter">Zion Advisory</p></div>
+                <button onclick="toggleBot()"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="botBody" class="h-80 p-8 overflow-y-auto bg-slate-50 space-y-4 text-sm font-bold leading-relaxed">
+                <div class="bg-white p-4 rounded-xl border border-gray-100">"Ask me about UAN, 7A proceedings, or Death Claim priorities."</div>
+            </div>
+            <div class="p-4 bg-white border-t flex gap-2">
+                <input id="botInput" type="text" placeholder="Type query..." class="flex-1 px-4 py-3 bg-slate-100 rounded-xl outline-none font-bold">
+                <button onclick="handleBot()" class="bg-blue-600 text-white px-5 rounded-xl"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        function toggleBot() { document.getElementById('botBox').classList.toggle('hidden'); }
+        function handleBot() {
+            const i = document.getElementById('botInput');
+            const b = document.getElementById('botBody');
+            if(!i.value) return;
+            b.innerHTML += `<div class="bg-blue-600 text-white p-4 rounded-xl self-end ml-10">${i.value}</div>`;
+            setTimeout(() => {
+                b.innerHTML += `<div class="bg-white p-4 rounded-xl border border-gray-100 text-gray-700">Understood. For PF related pricing or legal representation, please use our Contact form for an immediate callback.</div>`;
+                b.scrollTop = b.scrollHeight;
+            }, 600);
+            i.value = '';
+        }
+    </script>
+</body>
+</html>
